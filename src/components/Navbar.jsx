@@ -205,9 +205,13 @@ const Navbar = () => {
               transition={{ delay: 0.5 }}
               className="pb-6"
             >
-              <button className="w-full bg-black text-white py-3 rounded-full font-medium hover:scale-[1.02] duration-300">
+              <Link
+                to="/contact"
+                onClick={() => setToogle(false)}
+                className="w-full block text-center bg-black text-white py-3 rounded-full font-medium hover:scale-[1.02] duration-300"
+              >
                 Contact →
-              </button>
+              </Link>
             </motion.div>
 
           </motion.div>
